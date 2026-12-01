@@ -3,7 +3,7 @@
 This AppleScriptObjC use core image to display 25 pattern in window.
 
 ```bash
-# The script lock for PatternGallery.cikernel in Desktop folder
+# The script lock for PatternGallery. in Desktop folder
 {HOME}/Desktop/PatternGallery.metallib
 ```
 
